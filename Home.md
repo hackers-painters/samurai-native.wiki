@@ -1,4 +1,4 @@
-# Samurai-Native FAQ
+# FAQ
 
 1. **Samurai-Native是什么？**  
    * Samurai-Native是UI跨平台解决方案，通过浏览器内核将HTML及CSS渲染成为原生用户界面，目前只支持iOS版本，后续会支持Android。
